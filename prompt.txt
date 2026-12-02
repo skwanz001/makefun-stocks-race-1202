@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Race a tokenized stock trading bot live for 24 hours (stocks-race-24h-20261202-0400).
+Build only: a slow Donchian-breakout bot (main.ts) for NVDAX/QQQX/SPYX/TSLAX — enter on a new 240-bar high, bank half at +150 bps, exit under the 60-bar low or a 100 bps trailing stop — graded locally on the dev window (+$4.88, 22 trades, 0.75% max drawdown), then bundled and checked for submit by the parent session.
